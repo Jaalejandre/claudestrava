@@ -114,6 +114,16 @@ Z1: 0-119 · Z2: 120-148 · Z3: 149-163 · Z4: 164-178 · Z5: 179+
 
 ---
 
+## Resultado — Carrera completada (15 nov 2026)
+
+> **🏁 Ajuste de plan (23 nov 2026):** La carrera ya ocurrió. "Vuelta ciclista por la mañana" (15 nov, 06:22) registra **55.5 km** de distancia total (el segmento oficial "ETAPA CDMX RC 2026" dentro de la actividad marca 59.3 km / 457 m de desnivel, en línea con los 60 km / 486 m de la ruta), **2h18min en movimiento** (2h19min totales), **130 W promedio** (Z3/Z4, cerca del umbral estimado) y **169 bpm promedio** (Z4, 164-178) — esfuerzo sostenido y duro, consistente con una carrera corrida al límite, no con un paseo. Ritmo promedio ~24-25 km/h en una ruta con subida real (pico 2 405 m @ ~20 km).
+>
+> **Objetivo cumplido:** el objetivo fijado el 12 oct — terminar dentro del límite de tiempo, no un tiempo objetivo — se logró, y con un ritmo que de hecho sugiere más margen del que el cero-kilometraje-outdoor hacía temer. Resultado notable dado que el ciclo completo se hizo 100% indoor (Zwift) y la carrera fue el primer kilómetro outdoor de este plan.
+>
+> **El plan se da por concluido con la carrera.** No hay fase posterior definida — Fase 3 (Taper) terminaba precisamente el 15 nov. La semana post-carrera (16-22 nov) registra solo 1 actividad: caminata de recuperación el 21 nov (3.8 km, 73 min, ~106 bpm, esfuerzo relativo 12) — exactamente lo esperado en descanso post-evento, no requiere ajuste. Si el usuario quiere definir un nuevo objetivo (mantenimiento, otra carrera, etc.), eso es un plan nuevo, no una extensión de este.
+
+---
+
 ## Reglas de seguimiento
 
 - **Cada domingo:** reviso tu Strava de la semana + comparo con InBody cuando haya medición nueva → ver `03 Revisiones Semanales/`.
